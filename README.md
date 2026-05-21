@@ -48,9 +48,6 @@ do botão que você clica até o resultado que aparece na tela.
 
 ## 🖼️ Demonstração
 
-> 💡 **Dica:** tire um print da calculadora rodando no navegador, salve como `preview.png`
-> na pasta do projeto e a imagem aparecerá aqui automaticamente.
-
 <p align="center">
   <img src="preview.jpg" alt="Demonstração da calculadora" width="320"/>
 </p>
